@@ -1,5 +1,3 @@
-# Modelo de datos
-
 La API del almacén de papelería trabaja con **una única tabla**, `articulo`, que contiene el catálogo de productos que los clientes pueden consultar.
 
 ## Tabla `articulo`
